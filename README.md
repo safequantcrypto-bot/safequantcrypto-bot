@@ -75,6 +75,3 @@ The fee funds the index research and the analyst. It is not a yield, a buyback, 
 - Site: https://safequant.tech
 - X: https://x.com/SafeQuantCrypto
 
----
-
-*Educational index of cryptographic primitives, based on known exposure to Shor's and Grover's algorithms. Not an audit of any wallet, contract or chain. Not financial advice.*
