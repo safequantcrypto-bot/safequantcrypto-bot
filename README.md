@@ -1,4 +1,4 @@
-![SafeQuant](banner-x.png)
+![SafeQuant](https://raw.githubusercontent.com/safequantcrypto-bot/safequantcrypto-bot/main/github-header.png)
 
 # SafeQuant
 
