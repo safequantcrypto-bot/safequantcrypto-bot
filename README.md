@@ -64,6 +64,8 @@ Break estimates are the published ones: RSA-2048 ≈ 2×10⁷ physical qubits (G
 
 **Next update — wallet connect, guided by the agent.** Connect your wallet and SQ walks you through it live: account by account, the agent tells you how secure the cryptography you use really is — your score, your exposure, and your way out.
 
+**Agent to agent.** Connect your own agent to SQ and it reports back, continuously: the state of the cryptography your agent uses — scored, explained, and flagged the moment the exposure changes.
+
 ## Token
 
 **$SQNT is live on Pons** (Robinhood Chain).
