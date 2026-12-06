@@ -72,7 +72,7 @@ The fee funds the index research and the analyst. It is not a yield, a buyback, 
 
 ## Links
 
-- Site: https://liqhud.tech/sq-ae5b467f08dc9231/
+- Site: https://safequant.tech
 - X: https://x.com/SafeQuantCrypto
 
 ---
