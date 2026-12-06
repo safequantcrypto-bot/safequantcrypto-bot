@@ -44,7 +44,7 @@ One panel: your wallet, its score, and an agent that explains it.
 - **Ask** — the analyst explains the attack, quotes the published break estimate, and names what to migrate to. No price talk.
 - **Keep** — the gate is a balance check, not a transaction. Nothing to sign; your tokens never leave your wallet.
 
-The Desk opens at launch.
+Panel access: **10,000 $SQNT, once per wallet**. The Desk opens to holders.
 
 ## The Audit Agent
 
@@ -60,8 +60,19 @@ Three rules, applied in order:
 
 Break estimates are the published ones: RSA-2048 ≈ 2×10⁷ physical qubits (Gidney & Ekerå, 2021); secp256k1, P-256, Ed25519 and Schnorr ≈ 1.3×10⁷ qubits to break in a day (Webber et al., 2022). **No machine close to this exists today.** The score measures future exposure, not a present breach.
 
+## Token
+
+**$SQNT is live on Pons** (Robinhood Chain).
+
+- Contract: `0x1bde47e2f09e4d144634b428eea26c20f09996da`
+- Trade: https://ponsfamily.com/launchpad/0x1bde47e2f09e4d144634b428eea26c20f09996da
+- Supply: 1,000,000,000 — no mint
+- Trade fee: 2%
+- Panel access: 10,000 $SQNT, once per wallet
+
 ## Links
 
 - Site: https://safequant.tech
 - X: https://x.com/SafeQuantCrypto
+- Trade $SQNT: https://ponsfamily.com/launchpad/0x1bde47e2f09e4d144634b428eea26c20f09996da
 
