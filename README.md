@@ -44,7 +44,7 @@ One panel: your wallet, its score, and an agent that explains it.
 - **Ask** — the analyst explains the attack, quotes the published break estimate, and names what to migrate to. No price talk.
 - **Keep** — the gate is a balance check, not a transaction. Nothing to sign; your tokens never leave your wallet.
 
-Panel access: **10,000 $SQUANT, once per wallet**. The desk opens the day the token is live.
+The Desk opens at launch.
 
 ## The Audit Agent
 
@@ -59,16 +59,6 @@ Three rules, applied in order:
 3. **Design intent sets the top.** The NIST post-quantum standards — ML-KEM, ML-DSA, SLH-DSA — were selected against this threat and score 94–96.
 
 Break estimates are the published ones: RSA-2048 ≈ 2×10⁷ physical qubits (Gidney & Ekerå, 2021); secp256k1, P-256, Ed25519 and Schnorr ≈ 1.3×10⁷ qubits to break in a day (Webber et al., 2022). **No machine close to this exists today.** The score measures future exposure, not a present breach.
-
-## Token
-
-**$SQUANT** — Pons · Robinhood Chain
-
-- Supply: 1,000,000,000 — fixed at launch, no mint
-- Trade fee: 2% — set at launch, on Pons
-- Panel access: 10,000 $SQUANT — once per wallet
-
-The fee funds the index research and the analyst. It is not a yield, a buyback, or a revenue share.
 
 ## Links
 
